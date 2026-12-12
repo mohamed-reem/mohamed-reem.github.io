@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=El+Messiri:wght@500;600&family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202611121247" />
+  <link rel="stylesheet" href="styles.css?v=202612121310" />
   <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";</script>
 </head>
 <body class="locked">
@@ -169,6 +169,12 @@
             <li><span class="ei-label" data-i18n="timeLabel"></span><span id="katbTime"></span></li>
             <li><span class="ei-label" data-i18n="placeLabel"></span><span id="katbPlace"></span></li>
           </ul>
+          <div class="cal-buttons">
+            <a class="btn btn-outline" id="katbMapBtn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span data-i18n="mosqueMap"></span>
+            </a>
+          </div>
         </article>
 
         <article class="event-card featured reveal">
@@ -246,6 +252,6 @@
   <div class="toast" id="toast"></div>
   <audio id="bgMusic" loop preload="none"></audio>
 
-  <script src="script.js?v=202611121247"></script>
+  <script src="script.js?v=202612121310"></script>
 </body>
 </html>

@@ -16,6 +16,7 @@ const CONFIG = {
     date: "2026-12-25",
     time: { ar: "بعد صلاة العصر", en: "After Asr prayer" },
     place: { ar: "مسجد علي بن أبي طالب - قرية شبرابابل", en: "Ali Ibn Abi Talib Mosque - Shubra Babel" },
+    mapUrl: "https://maps.app.goo.gl/EW2TW9iQTFQYEKyv7",
   },
 
   whatsapp: "",      // e.g. "201001234567" (country code, no +). Leave empty to hide RSVP section
@@ -50,6 +51,7 @@ const T = {
     venueAddress: "طريق المحلة الكبرى - طنطا",
     transport: "المواصلات متوفرة من أمام كوبري الملهود بشبرابابل",
     openMap: "افتح الموقع على خرائط Google",
+    mosqueMap: "موقع المسجد على الخريطة",
     rsvpTitle: "تأكيد الحضور",
     rsvpSub: "يسعدنا تأكيد حضوركم قبل ٢٠ ديسمبر",
     rsvpName: "الاسم بالكامل", rsvpCount: "عدد الأفراد", rsvpMsg: "رسالة للعروسين (اختياري)",
@@ -82,6 +84,7 @@ const T = {
     venueAddress: "Al Mahalla Al Kobra - Tanta Road",
     transport: "Transportation available from in front of El Malhoud Bridge, Shubra Babel",
     openMap: "Open in Google Maps",
+    mosqueMap: "Mosque location on the map",
     rsvpTitle: "RSVP",
     rsvpSub: "Kindly confirm your attendance before December 20",
     rsvpName: "Full name", rsvpCount: "Number of guests", rsvpMsg: "A message for the couple (optional)",
@@ -352,6 +355,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Map
   $("#mapBtn").href = CONFIG.wedding.mapUrl;
+  if (CONFIG.katb.mapUrl) $("#katbMapBtn").href = CONFIG.katb.mapUrl;
+  else $("#katbMapBtn").parentElement.remove();
   $("#mapFrame").src = `https://maps.google.com/maps?q=${encodeURIComponent(CONFIG.wedding.mapEmbedQuery)}&z=14&output=embed`;
 
   // Music
