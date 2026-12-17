@@ -6,7 +6,7 @@ const CONFIG = {
   bride: { ar: "ريم", en: "Reem" },
 
   wedding: {
-    start: "2026-12-27T18:00:00+02:00",             // 27/12/2026 — 6 PM Cairo time
+    start: "2026-12-27T19:00:00+02:00",             // 27/12/2026 — 7 PM Cairo time
     end:   "2026-12-27T23:00:00+02:00",
     mapUrl: "https://maps.google.com/maps?rlz=1C5OZZY_enUS1214US1214&fvr=1&pvq=OiUweDE0ZjdiYTIzOWEzMmQ4Zjc6MHgxZGJmY2M2ODMxZDAxN2Fi&vet=10CAAQoqAOahgKEwioybKlvICYAxUAAAAAHQAAAAAQsAI..i&cs=0&um=1&ie=UTF-8&fb=1&gl=us&sa=X&ftid=0x14f7ba239a32d8f7:0x1dbfcc6831d017ab",
     mapEmbedQuery: "Wady El Amar Venue, Al Mahalla Al Kobra Tanta Road, Egypt",
